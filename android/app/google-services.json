@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "910777452172",
+    "project_id": "helphub-5adcd",
+    "storage_bucket": "helphub-5adcd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:910777452172:android:dec9753ec5998e13045da9",
+        "android_client_info": {
+          "package_name": "com.example.apphelphub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATRWqTLXDshvfxLQqmo0z2DrYSqyhsBSs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
